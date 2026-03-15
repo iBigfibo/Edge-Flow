@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useRef, useEffect, useCallback } from 'react';
-import Anthropic from 'anthropic';
+
 import MessageBubble from './MessageBubble';
 import TicketCard from '../ticket/TicketCard';
 import ResearchCard from '../research/ResearchCard';
